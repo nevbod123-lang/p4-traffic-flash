@@ -1,0 +1,23 @@
+P4 红绿灯 · 网页烧录说明
+固件：2026.12.16-stable-v22
+
+【Windows 测试】
+1. 双击「启动烧录页.bat」
+2. 用 Chrome / Edge 打开 http://localhost:8080
+3. USB 接右灯 → 点「烧录 · 右侧主控」
+4. 换接左灯 → 点「烧录 · 左侧从机」
+5. 手机连 P4-Traffic，打开 http://192.168.4.1 强刷
+
+【苹果电脑】
+1. 把整个 flash_web 文件夹拷过去
+2. 终端进入该文件夹，执行：
+   chmod +x 启动烧录页.command
+   ./启动烧录页.command
+   或：python3 -m http.server 8080
+3. Chrome 打开 http://localhost:8080
+4. 同上先右后左烧录
+
+注意：
+- 必须用 localhost 打开，不要双击 html
+- 右/左固件不能刷反
+- 不会改动 backup 里的备份
