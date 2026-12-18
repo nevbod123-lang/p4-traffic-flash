@@ -1,6 +1,6 @@
 {
-  "name": "P4 Traffic Light - LEFT Slave",
-  "version": "2026.12.16-stable-v22",
+  "name": "P4 Traffic Light - LEFT Slave (原始版本)",
+  "version": "2026.12.16-stable-v22-original",
   "new_install_prompt_erase": true,
   "builds": [
     {
