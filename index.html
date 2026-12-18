@@ -181,7 +181,16 @@
       <p class="ok" style="margin:12px 0 0">本页只负责刷固件，不会改你电脑上的源码。</p>
     </section>
 
-    <p class="foot">板型：ESP32-S3 · 需 Web Serial（Chrome / Edge）· 一次一块板</p>
+    <p class="foot">板型：ESP32-S3 · 需 Web Serial（Chrome / Edge）· 一次一块板 · 固件 v22</p>
   </main>
+  <script>
+    // file:// 下 Web Serial 不可用，提示改用本站 HTTPS
+    if (location.protocol === 'file:') {
+      document.querySelectorAll('.unsupported').forEach(function (el) {
+        el.style.display = 'block';
+        el.textContent = '请不要直接双击打开本文件。请用浏览器打开本站的在线地址（HTTPS）。';
+      });
+    }
+  </script>
 </body>
 </html>
